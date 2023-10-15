@@ -1,1 +1,1 @@
-# ecommerce-site
+# ecommerce-site for potters
