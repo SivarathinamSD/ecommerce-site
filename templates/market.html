@@ -1,0 +1,28 @@
+{% extends 'index.html' %}
+{% block title %} Market Page {% endblock %}
+
+{% block content %}
+<table>
+     <thead>
+        <tr>
+               <th>ID</th> 
+               <th>Name</th> 
+               <th>Barcode</th> 
+               <th>Price</th> 
+            </tr>
+        </thead>
+        
+        <tbody>{% for item in item_name %}
+            <tr>
+                
+                <td>{{ item.id }}</td>
+                <td> {{ item.name }}</td>
+                <td> {{ item.barcode }}</td>
+                <td>{{ item.price }}</td>
+
+            </tr>  {% endfor %}
+            
+        </tbody>
+      
+    </table>
+{% endblock %}

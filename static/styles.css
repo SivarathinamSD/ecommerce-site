@@ -3,20 +3,26 @@
   padding: 0;
   box-sizing: border-box;
 }
+body{
+  background-color: #F0F0F0;
+}
 .menu_bar{
   background-color: #451952;
-  height: 80px;
+  height: 50px;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 15px;
+  padding: 10px 5px;
+  
 }
 
 .logo{
   color: #F0F0F0;
-  font-size: 30px;
-  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-family: 'Unica One', sans-serif;
+  font-weight: bold;
+  margin-left: 20px;
 }
 
 .logo span{
@@ -38,7 +44,6 @@
   font-size: 20px;
   font-family: 'Montserrat', sans-serif;
   font-weight: 400;
-  transition: all 0.3s;
 }
 
 .menu_bar ul li a:hover{
@@ -56,6 +61,7 @@
   border-style: none;
   padding: 5px 10px;
   font-size: 20px;
+  color: rgb(0, 0, 0);
 }
 .menu_bar .searchbar{
   display: flex;
@@ -67,18 +73,24 @@
 .menu_bar .searchbar .filter{
   border-radius: 10px 0 0 10px;
   padding-right: leftpx ;
-  color: #662549;
   background-color: lightgray;
   width: 75px;
+  font-size: 16px;
+}
+.menu_bar .searchbar .filter:hover{
+  background-color: rgb(183, 181, 181);
 }
 .menu_bar .searchbar .search{
-
+  background-color: #F39F5A;
   border-radius: 0 10px 10px 0;
+}
+.menu_bar .searchbar .search:hover{
+  background-color: #d38a4e;
 }
 .menu_bar .searchbar button{
   height: 35px;
   width: 50px;
   border-style: none;
-  background-color: #F39F5A;
+  color: #662549;
 }
 
